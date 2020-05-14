@@ -1,16 +1,13 @@
 ### AD-MRI wiki
 
 Ongoing, intermediate results:
-- GitHub issue tracker
-- GitHub wiki
-- Status check-ins (slide deck)
+- Email (primary communication)
+- GitHub project and wiki
+- Status check-in (slide deck)
 - Experimentation (Jupyter notebooks)
 
-
-Anticipated end result:
+End result:
 - Final presentation (slide deck)
-- Final report with visualizations (Jupyter notebook)
-- Tutorial (Jupyter notebook)
-- Scripts (including library of created functions)
+- GitHub repo
 
 
